@@ -1,4 +1,4 @@
-# Linking Data
+# 1. Linking Data
 
 As OCTOPUS uses `make` to orchestrate everything, there are some conventions your data must adhere to. First, deposit the output folder from your sequencing run in the `data` directory
 
@@ -20,7 +20,7 @@ Similar to the fastq's, you can manually place `input.fasta` at `./octopus/pipel
 
 If you do not know your input, run `make de-novo` instead to take the pipeline through the _de novo_ assembly step. If you forget, and run `make all` the pipeline will throw an error.
 
-# The Pipeline
+# 2. Running the Pipeline
 
 After getting the data in place, make sure you `cd` into your octopus folder. From there we can drop into our docker image with
 
@@ -63,7 +63,7 @@ As the name suggests, results pertinent to an OCTOPUS run are aggregated into a 
 - `Contig`: the _de novo_ assembly. Note the first and last N bases (often 55 or 125) are repeated
 - `Ref_Seq`: sequence that _de novo_ assembly aligns to
 
-# Picking perfects
+# 3. Picking perfects
 
 One way you can analyze the results is by pasting the `aggregated-stats.tsv` into a spreadsheet
 
