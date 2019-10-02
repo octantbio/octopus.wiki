@@ -99,7 +99,7 @@ As the name suggests, results pertinent to an OCTOPUS run are aggregated into a 
 - `CIGAR`: CIGAR string from aligning the _de novo_ assembly to `DeNovo_Ref`
 - `LT_10`: percentage of input reference with < 10x coverage (ideally close to 0)
 - `LT_3`: percentage of input reference sequence with < 3x coverage (if not 0 inspect read pileup)
-- `BC_Contam`: are there multiple plasmids in this well (TRUE/FALSE)? [More details](#barcode-filter)
+- `BC_Contam`: are there multiple plasmids in this well (TRUE/FALSE)? ([more details](https://github.com/octantbio/octopus/wiki/Pipeline-Details#barcode-filter))
 - `n_vars`: number of variants detected by FreeBayes (note barcodes count as variants)
 - `n_barcodes`: number of barcodes detected
 - `expected_bcs`: expected number of barcodes based on the reference (in a perfect plasmid `n_vars = n_barcodes = expected_bcs`)
@@ -107,7 +107,7 @@ As the name suggests, results pertinent to an OCTOPUS run are aggregated into a 
 - `pos_1`: position of barcode 1 in _de novo_ assembly
 - `bc_N`: sequence of barcode N pulled from the variant caller (may be reverse complement; NA if missing)
 - `pos_N`: position of barcode N in _de novo_ assembly (NA if missing)
-- `Contaminants`: number of reads from "contaminants" ([more details](#percent-contaminants))
+- `Contaminants`: number of reads from "contaminants" ([more details](https://github.com/octantbio/octopus/wiki/Pipeline-Details#alternative-contaminants))
 - `Leftover`: number of reads in well leftover after filtering out "contaminants"
 - `Percent_aligned`: percentage of Leftover reads that align with the reference sequence.
 - `Contig`: the _de novo_ assembly. Note the first and last N bases (often 55 or 125) are repeated
