@@ -16,7 +16,7 @@ docker pull octant/octopus
 
 ```
 git clone https://github.com/octantbio/octopus.git
-cd octopus/docker
+cd octopus
 docker build .
 ```
 
