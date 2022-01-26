@@ -30,8 +30,6 @@ Clone this repository
 git clone https://github.com/octantbio/octopus.git
 ```
 
-or unzip the [latest release](https://github.com/octantbio/octopus/releases) tarball.
-
 ## Hardware
 
 For optimal performance, we recommend deploying on a machine with at least 32 GB of RAM and 16 cores. We use [GNU Parallel](https://www.gnu.org/software/parallel/) to distribute tasks where possible, and empirically, the RAM requirements seems to scale with the number of cores (e.g. 64 GB of RAM for 64 cores). The compute times (for 384 wells) scale asymptotically, suggesting a potential disk bottleneck.
